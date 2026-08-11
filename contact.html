@@ -92,8 +92,9 @@
 
   <!--
     Netlify form detection.
-    This hidden form helps Netlify detect the form during deployment.
+    This hidden form allows Netlify to detect the form during deployment.
   -->
+
   <form
     name="shadows-cyber-contact"
     method="POST"
@@ -101,6 +102,8 @@
     netlify-honeypot="bot-field"
     hidden
   >
+
+    <input type="hidden" name="form-name" value="shadows-cyber-contact">
 
     <input type="text" name="name">
 
@@ -115,6 +118,8 @@
     </select>
 
     <textarea name="message"></textarea>
+
+    <input type="checkbox" name="consent">
 
     <input type="text" name="bot-field">
 
@@ -213,21 +218,24 @@
         <form
           name="shadows-cyber-contact"
           method="POST"
-          action="/thank-you.html"
+          action="/"
           data-netlify="true"
-          netlify
           netlify-honeypot="bot-field"
           class="contact-form"
+          id="contact-form"
         >
 
           <!-- Required by Netlify -->
+
           <input
             type="hidden"
             name="form-name"
             value="shadows-cyber-contact"
           >
 
+
           <!-- Submission subject -->
+
           <input
             type="hidden"
             name="subject"
@@ -237,7 +245,10 @@
 
           <!-- Honeypot -->
 
-          <p class="honeypot">
+          <p
+            class="honeypot"
+            aria-hidden="true"
+          >
 
             <label>
               Do not fill this out if you are human:
@@ -391,6 +402,7 @@
           <button
             class="button button-primary"
             type="submit"
+            id="submit-button"
           >
             Send confidential inquiry ↗
           </button>
@@ -553,6 +565,81 @@
 
 
   <script src="script.js"></script>
+
+
+  <!--
+    Netlify form submission handler.
+
+    The form is submitted to Netlify in the background.
+    After Netlify accepts the submission, the visitor
+    is explicitly redirected to the custom thank-you page.
+  -->
+
+  <script>
+
+    (function () {
+
+      const form = document.getElementById("contact-form");
+      const button = document.getElementById("submit-button");
+
+      if (!form) {
+        return;
+      }
+
+      form.addEventListener("submit", async function (event) {
+
+        event.preventDefault();
+
+        if (!form.checkValidity()) {
+          form.reportValidity();
+          return;
+        }
+
+        button.disabled = true;
+        button.textContent = "Sending...";
+
+        try {
+
+          const formData = new FormData(form);
+
+          const encodedData = new URLSearchParams();
+
+          for (const [key, value] of formData.entries()) {
+            encodedData.append(key, value);
+          }
+
+          const response = await fetch("/", {
+            method: "POST",
+            headers: {
+              "Content-Type": "application/x-www-form-urlencoded"
+            },
+            body: encodedData.toString()
+          });
+
+          if (!response.ok) {
+            throw new Error("Form submission failed.");
+          }
+
+          window.location.href = "/thank-you.html";
+
+        } catch (error) {
+
+          console.error("Form submission error:", error);
+
+          button.disabled = false;
+          button.textContent = "Send confidential inquiry ↗";
+
+          alert(
+            "We could not submit your inquiry. Please try again."
+          );
+
+        }
+
+      });
+
+    })();
+
+  </script>
 
 </body>
 
