@@ -107,3 +107,54 @@ The primary customer-care contact is WhatsApp:
 
 The site includes a fixed floating WhatsApp button on the main pages so
 visitors can start a conversation without searching for the contact details.
+
+## V4 additions
+
+The homepage now includes a layered command-center hero, animated status,
+investigation matrix, case evidence showcase, replaceable local image and
+professional testimonial layout. The testimonials are placeholders and must
+be replaced with genuine, permission-based testimonials before publishing.
+
+### Netlify Forms
+
+The contact form now explicitly uses `data-netlify="true"`, `netlify`, a
+form-name field, honeypot, subject field and a static detection form.
+After deployment, verify `shadows-cyber-contact` under Netlify Dashboard -> Forms.
+Test the form on the live HTTPS domain rather than by opening the HTML file
+locally.
+
+
+## V5 futuristic hero layer
+
+The hero's right side is now a fully coded interface rather than a blank area:
+radar rings, scanning beam, live nodes, target map, investigation matrix,
+evidence counters, diagnostics, floating data particles, terminal typing,
+mouse parallax, scanline and a system rail.
+
+The extra styling is isolated in `hero-v5.css` so it is easy to edit.
+
+
+## V6 hero refinements
+
+The hero copy has been shifted slightly right and widened so the status line,
+investigation label and main headline have cleaner wrapping on desktop.
+
+A new right-side `Case Intelligence` panel fills the previously empty hero
+space with concise TRACE / CONNECT / DOCUMENT workflow information.
+
+
+## V7 desktop layout fix
+
+The intelligence side panel is now anchored to the hero itself at desktop
+widths instead of being positioned inside the command-center grid. This keeps
+the hero copy, command HUD, and intelligence panel as separate visual layers.
+Laptop breakpoints narrow the side panel while phone/tablet layouts continue
+to stack it normally.
+
+
+## V8 laptop command-center adjustment
+
+The center command display has been given a dedicated minimum width on desktop
+and laptop screens so its HUD contents have room to render. The side intelligence
+panel and left hero copy are not moved or restyled, and the existing responsive
+stacking remains unchanged below 1100px.

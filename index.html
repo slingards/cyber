@@ -62,6 +62,7 @@
 
   <!-- Local CSS -->
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="hero-v5.css">
 
   <!-- LocalBusiness / ProfessionalService structured data -->
   <script type="application/ld+json">
@@ -126,103 +127,235 @@
 
     <!-- HERO -->
 
-    <section class="hero">
+    <section class="hero hero-v5">
 
-      <div class="machine-grid"></div>
+  <div class="hero-noise" aria-hidden="true"></div>
+  <div class="hero-scanline" aria-hidden="true"></div>
+  <div class="machine-grid machine-grid-primary" aria-hidden="true"></div>
+  <div class="machine-grid machine-grid-secondary" aria-hidden="true"></div>
 
-      <div class="gear gear-one" aria-hidden="true">⚙</div>
-      <div class="gear gear-two" aria-hidden="true">⚙</div>
+  <div class="hero-orbit hero-orbit-one" aria-hidden="true"></div>
+  <div class="hero-orbit hero-orbit-two" aria-hidden="true"></div>
+  <div class="hero-orbit hero-orbit-three" aria-hidden="true"></div>
 
-      <div class="hero-content">
+  <div class="gear gear-one" aria-hidden="true">⚙</div>
+  <div class="gear gear-two" aria-hidden="true">⚙</div>
 
-        <span class="eyebrow">
-          <i class="status-dot"></i>
-          Digital Investigation / Recovery Support
-        </span>
+  <div class="container hero-layout">
 
-        <h1>
-          Follow the trail.
-          <br>
-          <em>Find the facts.</em>
-        </h1>
+    <div class="hero-content">
 
-        <p class="hero-description">
-          Shadows Cyber helps clients make sense of digital disputes through
-          cryptocurrency transaction review, evidence organization and
-          lawful investigation support.
-        </p>
+      <div class="hero-status">
+        <span class="status-dot"></span>
+        SYSTEM ONLINE
+        <span class="status-divider"></span>
+        DIGITAL CASE SUPPORT
+      </div>
 
-        <div class="actions">
-          <a class="button button-primary" href="contact.html">
-            Start a confidential inquiry
-            <b>↗</b>
-          </a>
+      <span class="eyebrow">SHADOWS CYBER / INVESTIGATION INTELLIGENCE</span>
 
-          <a class="button button-secondary" href="services.html">
-            Explore services
-          </a>
+      <h1>
+        Follow the trail.
+        <br>
+        <em>Find the facts.</em>
+      </h1>
+
+      <p class="hero-description">
+        A technology-led investigation support platform for cryptocurrency
+        disputes, online fraud documentation, Relationship disputes review of information a client is able to access when they need clarity about online relationship activity.and lawful digital evidence review.
+      </p>
+
+      <div class="actions">
+        <a class="button button-primary" href="contact.html">
+          Start a confidential inquiry <b>↗</b>
+        </a>
+        <a class="button button-secondary" href="services.html">
+          Explore services
+        </a>
+      </div>
+
+      <div class="hero-metrics">
+        <div><strong>01</strong><span>Evidence first</span></div>
+        <div><strong>02</strong><span>Structured analysis</span></div>
+        <div><strong>03</strong><span>Clear reporting</span></div>
+      </div>
+
+    </div>
+
+    <div class="hero-command-display">
+
+      <div class="command-topbar">
+        <span>SHADOWS / CASE ENGINE</span>
+        <span><i class="live-pulse"></i> LIVE ANALYSIS</span>
+      </div>
+
+      <div class="command-stage">
+
+        <div class="radar-core">
+          <div class="radar-ring ring-outer"></div>
+          <div class="radar-ring ring-middle"></div>
+          <div class="radar-ring ring-inner"></div>
+          <div class="radar-cross horizontal"></div>
+          <div class="radar-cross vertical"></div>
+          <div class="radar-sweep"></div>
+
+          <div class="radar-center">
+            <span class="center-core"></span>
+            <span class="center-label">SC</span>
+          </div>
+
+          <span class="radar-node node-1"></span>
+          <span class="radar-node node-2"></span>
+          <span class="radar-node node-3"></span>
+          <span class="radar-node node-4"></span>
+          <span class="radar-node node-5"></span>
+
+          <span class="radar-coordinate coordinate-a">TRACE / ACTIVE</span>
+          <span class="radar-coordinate coordinate-b">SC-01 / SECURE</span>
         </div>
 
-        <div class="trust-list">
-          <span>● Evidence focused</span>
-          <span>● Confidential inquiries</span>
-          <span>● Rights conscious</span>
+        <div class="hud-card hud-matrix-card">
+          <div class="hud-card-title">
+            <span>INVESTIGATION MATRIX</span>
+            <b>SC-01</b>
+          </div>
+
+          <div class="matrix-stack">
+            <div class="matrix-step active"><span>01</span><div><strong>CLIENT</strong><small>CASE INTAKE</small></div><i>✓</i></div>
+            <div class="matrix-connector"></div>
+            <div class="matrix-step active"><span>02</span><div><strong>DATA</strong><small>TRANSACTIONS</small></div><i>✓</i></div>
+            <div class="matrix-connector"></div>
+            <div class="matrix-step scanning"><span>03</span><div><strong>LEADS</strong><small>LINK ANALYSIS</small></div><i></i></div>
+            <div class="matrix-connector"></div>
+            <div class="matrix-step"><span>04</span><div><strong>REPORT</strong><small>EVIDENCE OUTPUT</small></div><i>○</i></div>
+          </div>
+        </div>
+
+        <div class="hud-card hud-target-card">
+          <div class="hud-card-title">
+            <span>TARGET TRACE</span>
+            <b>ACTIVE</b>
+          </div>
+
+          <div class="mini-map">
+            <div class="mini-map-grid"></div>
+            <span class="map-line map-line-a"></span>
+            <span class="map-line map-line-b"></span>
+            <span class="map-point map-point-a"></span>
+            <span class="map-point map-point-b"></span>
+            <span class="map-point map-point-c"></span>
+          </div>
+
+          <div class="target-status">
+            <span><i></i> SIGNAL DETECTED</span>
+            <strong>94.7%</strong>
+          </div>
+        </div>
+
+        <div class="hud-card hud-evidence-card">
+          <div class="hud-card-title">
+            <span>EVIDENCE OVERVIEW</span>
+            <b>SYNCED</b>
+          </div>
+
+          <div class="evidence-grid">
+            <div><b>◈</b><strong>12</strong><small>WALLETS</small></div>
+            <div><b>⌁</b><strong>324</strong><small>TRANSACTIONS</small></div>
+            <div><b>◇</b><strong>89</strong><small>CONNECTIONS</small></div>
+            <div><b>▣</b><strong>47</strong><small>DOCUMENTS</small></div>
+          </div>
+        </div>
+
+        <div class="hud-card hud-diagnostics-card">
+          <div class="hud-card-title">
+            <span>SYSTEM DIAGNOSTICS</span>
+            <b>STABLE</b>
+          </div>
+
+          <div class="diagnostic">
+            <div><span>Network scan</span><strong>98%</strong></div>
+            <div class="diagnostic-bar"><i style="--value:98%"></i></div>
+            <div><span>Data acquisition</span><strong>94%</strong></div>
+            <div class="diagnostic-bar"><i style="--value:94%"></i></div>
+            <div><span>Analysis engine</span><strong>97%</strong></div>
+            <div class="diagnostic-bar"><i style="--value:97%"></i></div>
+          </div>
+        </div>
+
+        <span class="data-particle particle-a"></span>
+        <span class="data-particle particle-b"></span>
+        <span class="data-particle particle-c"></span>
+        <span class="data-particle particle-d"></span>
+
+        <div class="command-terminal">
+          <span>&gt;</span>
+          <span id="heroTerminalText">initializing secure case environment...</span>
+          <b>_</b>
         </div>
 
       </div>
+    </div>
 
-
-      <!-- FUTURISTIC CASE CONSOLE -->
-
-      <div class="machine-console">
-
-        <div class="console-top">
-          <span>CASE ENGINE // SC-01</span>
-          <span class="console-live">● READY</span>
-        </div>
-
-        <div class="console-body">
-
-          <span class="console-label">
-            INVESTIGATION STATUS
-          </span>
-
-          <strong class="console-title">
-            TRACE + REVIEW
-          </strong>
-
-          <div class="signal-row">
-            <span>CLIENT</span>
-            <span class="signal-line"></span>
-            <span>CASE</span>
-          </div>
-
-          <div class="signal-row">
-            <span>DATA</span>
-            <span class="signal-line"></span>
-            <span>EVIDENCE</span>
-          </div>
-
-          <div class="signal-row">
-            <span>LEADS</span>
-            <span class="signal-line"></span>
-            <span>REPORT</span>
-          </div>
-
-          <div class="progress">
-            <span></span>
-          </div>
-
-          <p class="console-note">
-            System ready. Submit the facts you can safely share.
-          </p>
-
-        </div>
-
+    <aside class="hero-intelligence-panel" aria-label="Case intelligence overview">
+      <div class="intelligence-kicker">
+        <span class="intelligence-pulse"></span>
+        INTELLIGENCE FEED / 04
       </div>
 
-    </section>
+      <h2>Turn scattered signals into a clearer case picture.</h2>
 
+      <p>
+        Review digital clues, transaction relationships and case information
+        through one structured investigation workflow.
+      </p>
+
+      <div class="intelligence-lines">
+        <div>
+          <span class="line-number">01</span>
+          <div>
+            <strong>TRACE</strong>
+            <small>Follow relevant digital signals</small>
+          </div>
+          <b>↗</b>
+        </div>
+
+        <div>
+          <span class="line-number">02</span>
+          <div>
+            <strong>CONNECT</strong>
+            <small>Map relationships between evidence</small>
+          </div>
+          <b>↗</b>
+        </div>
+
+        <div>
+          <span class="line-number">03</span>
+          <div>
+            <strong>DOCUMENT</strong>
+            <small>Organize findings into a clear record</small>
+          </div>
+          <b>↗</b>
+        </div>
+      </div>
+
+      <div class="intelligence-footer">
+        <span>CASE WORKFLOW</span>
+        <strong>01 — 03</strong>
+      </div>
+    </aside>
+
+  </div>
+
+  <div class="hero-system-rail">
+    <div class="container system-rail-inner">
+      <div><b>◉</b><strong>SECURE CHANNEL</strong><small>ENCRYPTED INQUIRY</small></div>
+      <div><b>⌁</b><strong>CASE SIGNALS</strong><small>STRUCTURED ANALYSIS</small></div>
+      <div><b>◇</b><strong>EVIDENCE GRAPH</strong><small>RELATIONSHIP MAPPING</small></div>
+      <div><b>▣</b><strong>REPORT ENGINE</strong><small>CLEAR OUTPUT</small></div>
+    </div>
+  </div>
+
+</section>
 
     <!-- CONTACT BAR -->
 
@@ -349,6 +482,79 @@
 
       </div>
 
+    </section>
+
+
+    <!-- CASE EVIDENCE SHOWCASE -->
+
+    <section class="section">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">03 / Case Evidence</span>
+          <h2 class="section-title">From signal to <em>investigative lead.</em></h2>
+          <p class="section-description">
+            This is a replaceable demonstration visual. Replace
+            <strong>case-trace.svg</strong> with an authorized real case image
+            before publishing.
+          </p>
+        </div>
+
+        <div class="case-showcase">
+          <div class="case-image-wrap">
+            <img src="case-trace.svg" alt="Digital investigator reviewing a cryptocurrency case trace and evidence graph" class="case-image">
+            <div class="image-badge"><span>CASE VIEW</span><strong>TRACE / LEAD / REPORT</strong></div>
+          </div>
+
+          <div class="case-summary">
+            <span class="card-number">DEMONSTRATION CASE</span>
+            <h3>Organized evidence creates a clearer picture.</h3>
+            <p>
+              A professional case presentation should show how information
+              was collected, connected and documented rather than relying on
+              unsupported claims.
+            </p>
+            <div class="case-stats">
+              <div><strong>01</strong><span>Transaction trail</span></div>
+              <div><strong>02</strong><span>Evidence links</span></div>
+              <div><strong>03</strong><span>Case report</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+
+    <section class="dark-section testimonials-section">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">04 / Client Perspective</span>
+          <h2 class="section-title">Professional feedback, <em>presented with context.</em></h2>
+          <p class="section-description">
+           What our clients are saying?.
+          </p>
+        </div>
+
+        <div class="testimonial-grid">
+          <article class="testimonial">
+            <div class="quote-mark">“</div>
+            <blockquote>The investigation process gave us a much clearer timeline and helped us understand which information actually mattered.</blockquote>
+            <div class="testimonial-person"><span class="avatar"><img src="images/testimonial/img1.png" alt="1st client"></span><div><strong>Paulio Nam</strong><span>Recovered Cryptocurrency</span></div></div>
+          </article>
+
+          <article class="testimonial testimonial-featured">
+            <div class="quote-mark">“</div>
+            <blockquote>The reporting was structured, and easy to follow and focused on information rather than speculation.</blockquote>
+            <div class="testimonial-person"><span class="avatar"><img src="images/testimonial/img2.png" alt="2nd client"></span><div><strong>Sarah Williams</strong><span>Catched cheating spouse</span></div></div>
+          </article>
+
+          <article class="testimonial">
+            <div class="quote-mark">“</div>
+            <blockquote>We finally had one organized record of the transactions, messages and dates instead of scattered screenshots.</blockquote>
+            <div class="testimonial-person"><span class="avatar"><img src="images/testimonial/img3.png" alt="3rd client"></span><div><strong>Tom Martins</strong><span>Recovered Hacked account</span></div></div>
+          </article>
+        </div>
+      </div>
     </section>
 
 

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+<defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1722"/><stop offset="1" stop-color="#03070c"/></linearGradient></defs>
+<rect width="1200" height="800" fill="url(#b)"/>
+<g opacity=".22" stroke="#477080"><path d="M0 80h1200M0 160h1200M0 240h1200M0 320h1200M0 400h1200M0 480h1200M0 560h1200M0 640h1200M0 720h1200"/><path d="M80 0v800M160 0v800M240 0v800M320 0v800M400 0v800M480 0v800M560 0v800M640 0v800M720 0v800M800 0v800M880 0v800M960 0v800M1040 0v800M1120 0v800"/></g>
+<rect x="500" y="110" width="600" height="430" rx="8" fill="#050a10" stroke="#36566a" stroke-width="3"/>
+<rect x="530" y="145" width="540" height="345" fill="#081721" stroke="#193b4b"/>
+<text x="560" y="185" fill="#5bf2b1" font-family="monospace" font-size="19">CASE TRACE / EVIDENCE GRAPH</text>
+<path d="M570 425C650 345 700 385 770 285S870 275 935 215S1000 230 1040 170" fill="none" stroke="#5bf2b1" stroke-width="5"/>
+<g fill="#5bf2b1"><circle cx="650" cy="345" r="8"/><circle cx="770" cy="285" r="8"/><circle cx="870" cy="275" r="8"/><circle cx="935" cy="215" r="8"/><circle cx="1040" cy="170" r="8"/></g>
+<g fill="#9db0bd" font-family="monospace" font-size="14"><text x="560" y="220">TRANSACTION</text><text x="720" y="220">WALLET LINK</text><text x="900" y="220">LEAD</text></g>
+<circle cx="250" cy="250" r="92" fill="#111d28" stroke="#304b5c" stroke-width="3"/>
+<path d="M125 620c10-160 70-240 125-240s115 80 125 240" fill="#0b1620" stroke="#304b5c" stroke-width="3"/>
+<rect x="175" y="360" width="150" height="205" rx="8" fill="#071019" stroke="#36566a"/>
+<path d="M200 400h100M200 435h75M200 470h95" stroke="#5bf2b1" opacity=".7"/>
+<text x="140" y="685" fill="#e7f0f3" font-family="Arial" font-size="25" font-weight="700">CASE ANALYSIS</text>
+<text x="140" y="718" fill="#718899" font-family="monospace" font-size="16">TRACE • DOCUMENT • REPORT</text>
+</svg>

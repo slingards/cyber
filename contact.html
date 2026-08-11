@@ -68,6 +68,16 @@
   </header>
 
 
+  <!-- netlify-form-detection: explicit static declaration for Netlify -->
+  <form name="shadows-cyber-contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" hidden>
+    <input type="text" name="name">
+    <input type="email" name="email">
+    <input type="tel" name="phone">
+    <select name="service"><option value="">Select a service</option></select>
+    <textarea name="message"></textarea>
+    <input type="text" name="bot-field">
+  </form>
+
   <main>
 
     <section class="page-hero">
@@ -158,6 +168,7 @@
           method="POST"
           action="thank-you.html"
           data-netlify="true"
+          netlify
           netlify-honeypot="bot-field"
           class="contact-form"
         >
@@ -166,6 +177,12 @@
             type="hidden"
             name="form-name"
             value="shadows-cyber-contact"
+          >
+
+          <input
+            type="hidden"
+            name="subject"
+            value="New Shadows Cyber Website Inquiry"
           >
 
 
