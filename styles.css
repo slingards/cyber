@@ -70,6 +70,10 @@ img {
   display: block;
 }
 
+.hero-command-display{
+  padding: 30px;
+}
+
 .container {
   width: min(var(--max), calc(100% - 48px));
   margin-inline: auto;
@@ -825,10 +829,17 @@ img {
 
 /* ---------- Responsive ---------- */
 
+@media (max-width: 650px) {
+.hud-diagnostics-card > .hud-card-title {
+  display: none;
+}
+}
+
 @media (max-width: 950px) {
   .main-nav {
     display: none;
   }
+
 
   .nav-toggle {
     display: block;
